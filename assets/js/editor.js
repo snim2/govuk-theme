@@ -14,7 +14,7 @@ wp.domReady(() => {
         'core/code',
         // 'core/column',
         // 'core/columns',
-        'core/cover',
+        // 'core/cover',
         // 'core/embed',
         // 'core/file',
         'core/freeform',
