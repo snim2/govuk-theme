@@ -1,0 +1,22 @@
+{
+    "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+    "landingPage": "/",
+    "login": true,
+    "preferredVersions": {
+        "php": "8.3",
+        "wp": "latest"
+    },
+    "steps": [
+        {
+            "step": "installTheme",
+            "themeData": {
+                "resource": "url",
+                "url": "https://github-proxy.com/proxy/?repo=snim2/govuk-theme&branch=main",
+                "caption": "Downloading the GOV.UK theme"
+            },
+            "options": {
+                "activate": true
+            }
+        }
+    ]
+}

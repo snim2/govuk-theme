@@ -4,6 +4,10 @@ A WordPress theme built by [dxw](https://dxw.com) that implements the [GOV.UK De
 
 Currently, the theme applies v6 of GOV.UK Frontend.
 
+## Try it in WordPress Playground
+
+[![Open in WordPress Playground](https://img.shields.io/badge/Open%20in-WordPress%20Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/snim2/govuk-theme/main/blueprint.json)
+
 ## Developing the theme
 
 Install the dependencies:
