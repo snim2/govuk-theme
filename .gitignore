@@ -69,3 +69,4 @@ tmp/
 .php_cs.cache
 .sass-cache/
 *.bak*
+blueprint-local.json

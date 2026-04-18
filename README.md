@@ -8,6 +8,37 @@ Currently, the theme applies v6 of GOV.UK Frontend.
 
 [![Open in WordPress Playground](https://img.shields.io/badge/Open%20in-WordPress%20Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/snim2/govuk-theme/main/blueprint.json)
 
+## Running the theme locally via WordPress Playground
+
+A local `blueprint.json` file needs to be slightly different to the one we use for `playground.wordpress.net`.
+
+To run this theme locally via Playground, add the JSON below to a file called `blueprint-local.json`:
+
+```json
+{
+    "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+    "landingPage": "/",
+    "login": true,
+    "plugins": ["advanced-custom-fields"],
+    "preferredVersions": {
+        "php": "8.3",
+        "wp": "latest"
+    },
+    "steps": [
+        {
+            "step": "activateTheme",
+            "themeFolderName": "govuk-theme"
+        }
+    ]
+}
+```
+
+then run:
+
+```sh
+npx @wp-playground/cli server --mount=./:/wordpress/wp-content/themes/govuk-theme --blueprint=./blueprint-local.json
+```
+
 ## Developing the theme
 
 Install the dependencies:
