@@ -2,6 +2,10 @@
 
 global $post;
 
+if (is_null($post)) {
+    return;
+}
+
 $ancestors = array_reverse(get_post_ancestors($post->ID)); ?>
 <?php if (!is_front_page() && !is_search()) : ?>
     <nav class="govuk-breadcrumbs" aria-label="Breadcrumb">
