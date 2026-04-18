@@ -27,7 +27,7 @@ describe(\Dxw\GovukTheme\Theme\Scripts::class, function () {
             expect('add_theme_support')->toBeCalled()->once()->with('editor-styles');
 
             allow('add_editor_style')->toBeCalled();
-            expect('add_editor_style')->toBeCalled()->once()->with('../static/editor.min.css');
+            expect('add_editor_style')->toBeCalled()->once()->with('static/editor.min.css');
 
             $this->scripts->register();
         });
@@ -36,7 +36,7 @@ describe(\Dxw\GovukTheme\Theme\Scripts::class, function () {
     describe('->getAssetPath()', function () {
         it('gets the path of the assets', function () {
             allow('get_template_directory_uri')->toBeCalled()->andReturn('http://foo.bar.invalid/cat/dog');
-            expect($this->scripts->getAssetPath('meow'))->toEqual('http://foo.bar.invalid/cat/static/meow');
+            expect($this->scripts->getAssetPath('meow'))->toEqual('http://foo.bar.invalid/cat/dog/static/meow');
         });
     });
 
@@ -47,7 +47,7 @@ describe(\Dxw\GovukTheme\Theme\Scripts::class, function () {
             $this->scripts->assetPath('meow');
             $result = ob_get_contents();
             ob_end_clean();
-            expect($result)->toEqual('_http://foo.bar.invalid/cat/static/meow_');
+            expect($result)->toEqual('_http://foo.bar.invalid/cat/dog/static/meow_');
         });
     });
 
@@ -57,11 +57,11 @@ describe(\Dxw\GovukTheme\Theme\Scripts::class, function () {
 
             allow('wp_enqueue_script')->toBeCalled();
 
-            expect('wp_enqueue_script')->toBeCalled()->once()->with('main', 'http://a.invalid/static/main.min.js', ['jquery'], '', true);
+            expect('wp_enqueue_script')->toBeCalled()->once()->with('main', 'http://a.invalid/zzz/static/main.min.js', ['jquery'], '', true);
 
             allow('wp_enqueue_style')->toBeCalled();
 
-            expect('wp_enqueue_style')->toBeCalled()->once()->with('main', 'http://a.invalid/static/main.min.css');
+            expect('wp_enqueue_style')->toBeCalled()->once()->with('main', 'http://a.invalid/zzz/static/main.min.css');
 
             $this->scripts->wpEnqueueScripts();
         });
@@ -73,7 +73,7 @@ describe(\Dxw\GovukTheme\Theme\Scripts::class, function () {
                 allow('filemtime')->toBeCalled()->andReturn('1615926129');
                 allow('wp_enqueue_script')->toBeCalled();
                 expect('wp_enqueue_script')->toBeCalled()->once();
-                expect('wp_enqueue_script')->toBeCalled()->with('theme-editor', 'http://a.invalid/static/editor.min.js', ['wp-blocks', 'wp-dom'], '1615926129', true);
+                expect('wp_enqueue_script')->toBeCalled()->with('theme-editor', 'http://a.invalid/zzz/static/editor.min.js', ['wp-blocks', 'wp-dom'], '1615926129', true);
 
                 $this->scripts->wpEnqueueEditorScripts();
             });
