@@ -6,23 +6,89 @@
       "customDuotone": false,
       "customGradient": false,
       "defaultPalette": false,
-      "gradients": {},
+      "defaultGradients": false,
+      "gradients": [],
       "link": false,
       "palette": [
         {
           "name": "Black",
           "slug": "black",
-          "color": "#000"
+          "color": "#0b0c0c"
         },
         {
           "name": "White",
           "slug": "white",
-          "color": "#fff"
+          "color": "#ffffff"
+        },
+        {
+          "name": "Dark Grey",
+          "slug": "dark-grey",
+          "color": "#484949"
+        },
+        {
+          "name": "Mid Grey",
+          "slug": "mid-grey",
+          "color": "#cecece"
         },
         {
           "name": "Light Grey",
           "slug": "light-grey",
-          "color": "#b1b4b6"
+          "color": "#f3f3f3"
+        },
+        {
+          "name": "Blue",
+          "slug": "blue",
+          "color": "#1d70b8"
+        },
+        {
+          "name": "Dark Blue",
+          "slug": "dark-blue",
+          "color": "#0f385c"
+        },
+        {
+          "name": "Light Blue",
+          "slug": "light-blue",
+          "color": "#5694ca"
+        },
+        {
+          "name": "Green",
+          "slug": "green",
+          "color": "#0f7a52"
+        },
+        {
+          "name": "Teal",
+          "slug": "teal",
+          "color": "#158187"
+        },
+        {
+          "name": "Red",
+          "slug": "red",
+          "color": "#ca3535"
+        },
+        {
+          "name": "Orange",
+          "slug": "orange",
+          "color": "#f47738"
+        },
+        {
+          "name": "Yellow",
+          "slug": "yellow",
+          "color": "#ffdd00"
+        },
+        {
+          "name": "Purple",
+          "slug": "purple",
+          "color": "#54319f"
+        },
+        {
+          "name": "Magenta",
+          "slug": "magenta",
+          "color": "#ca357c"
+        },
+        {
+          "name": "Brown",
+          "slug": "brown",
+          "color": "#99704a"
         }
       ]
     },
@@ -36,31 +102,98 @@
       "dropCap": false,
       "letterSpacing": false,
       "fontWeight": false,
+      "fontFamilies": [
+        {
+          "name": "GDS Transport",
+          "slug": "gds-transport",
+          "fontFamily": "\"GDS Transport\", arial, sans-serif"
+        }
+      ],
       "fontSizes": [
         {
           "name": "Small",
-          "slug": "normal",
+          "slug": "small",
           "size": "1rem"
         },
         {
-          "name": "Normal",
-          "slug": "normal",
+          "name": "Body",
+          "slug": "body",
           "size": "1.1875rem"
         },
         {
-          "name": "Medium",
-          "slug": "medium",
+          "name": "Heading S",
+          "slug": "heading-s",
+          "size": "1.1875rem"
+        },
+        {
+          "name": "Heading M",
+          "slug": "heading-m",
           "size": "1.5rem"
         },
         {
-          "name": "Large",
-          "slug": "large",
-          "size": "2rem"
+          "name": "Heading L",
+          "slug": "heading-l",
+          "size": "2.25rem"
         },
         {
-          "name": "Huge",
-          "slug": "huge",
+          "name": "Heading XL",
+          "slug": "heading-xl",
           "size": "3rem"
+        },
+        {
+          "name": "Heading XXL",
+          "slug": "heading-xxl",
+          "size": "5rem"
+        }
+      ]
+    },
+    "spacing": {
+      "customSpacingSize": false,
+      "spacingSizes": [
+        {
+          "name": "1",
+          "slug": "1",
+          "size": "5px"
+        },
+        {
+          "name": "2",
+          "slug": "2",
+          "size": "10px"
+        },
+        {
+          "name": "3",
+          "slug": "3",
+          "size": "15px"
+        },
+        {
+          "name": "4",
+          "slug": "4",
+          "size": "20px"
+        },
+        {
+          "name": "5",
+          "slug": "5",
+          "size": "25px"
+        },
+        {
+          "name": "6",
+          "slug": "6",
+          "size": "30px"
+        },
+        {
+          "name": "7",
+          "slug": "7",
+          "size": "40px"
+        },
+        {
+          "name": "8",
+          "slug": "8",
+          "size": "50px"
+        },
+        {
+          "name": "9",
+          "slug": "9",
+          "size": "60px"
         }
       ]
     },
